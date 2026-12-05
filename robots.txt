@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ryoosm72-stack.github.io/yullang-forklift/sitemap.xml
